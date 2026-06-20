@@ -13,4 +13,4 @@ Celem jest maksymalizacja sumy (v_i * x_i) przedmiotów umieszczonych w plecaku 
 Uruchomienie projektu generuje i wypisuje instancję problemu, a następnie zwraca rozwiązanie problemu dla zadanej instancji.
 
 ## Uruchomienie projektu
-Aby uruchomić projekt, należy wykorzystać oprogramownie uruchomić plik `Main.java` w oprogramowaniu IntelliJ IDEA, które w konsoli wypisze instancję problemu jak i jej rozwiązanie.
+Aby uruchomić projekt, należy uruchomić plik `Main.java` w oprogramowaniu IntelliJ IDEA, które w konsoli wypisze instancję problemu jak i jej rozwiązanie.
