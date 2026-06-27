@@ -6,7 +6,7 @@ Projekt implementuje generator instancji oraz algorytm dla nieograniczonego prob
 
 Każdy rodzaj przedmiotu opisany jest przez:
 - v_i – wartość przedmiotu,
--  – wagę przedmiotu.
+- w_i – wagę przedmiotu.
 
 Celem jest maksymalizacja sumy (v_i * x_i) przedmiotów umieszczonych w plecaku przy zachowaniu ograniczenia pojemności.
 
